@@ -73,3 +73,40 @@ de:
     POSITION_BOTTOM: Unten
     POSITION_TOP: Oben
     POSITION_HELP: Wähle, wo das Banner erscheinen soll
+zh:
+  PLUGIN_CUSTOM_BANNER:
+    CONTENT: 横幅内容
+    CONTENT_HELP: 横幅内容必须是有效的 HTML
+    CONTENT_DEFAULT: 由 <b>Custom Banner</b> 插件添加的自定义文本（禁用插件即可移除）
+    BG_COLOUR: 横幅背景颜色
+    BG_COLOUR_HELP: 横幅的背景颜色
+    FG_COLOUR: 文本颜色
+    FG_COLOUR_HELP: 横幅中的文本颜色
+    BOX_SHADOW: 显示阴影
+    BOX_SHADOW_HELP: 在横幅下方显示阴影
+    BUTTON_TEXT: 操作按钮文本
+    BUTTON_TEXT_HELP: 按钮文本必须是有效的 HTML
+    BUTTON_TEXT_DEFAULT: 点击我……
+    BUTTON: 显示操作按钮
+    BUTTON_HELP: 显示链接到指定 URL 的操作按钮
+    BUTTON_URL: 按钮 URL
+    BUTTON_URL_HELP: 按钮链接的目标地址
+    DISMISS_TEXT: 关闭按钮文本
+    DISMISS_TEXT_HELP: 关闭按钮文本必须是有效的 HTML
+    DISMISS_TEXT_DEFAULT: 关闭
+    DISMISS_BUTTON: 显示关闭按钮
+    DISMISS_BUTTON_HELP: 显示关闭按钮，点击后在指定时间内隐藏横幅
+    DISMISS_COOKIE_MAX_AGE: 关闭后隐藏时长
+    DISMISS_COOKIE_MAX_AGE_HELP: 访客点击关闭按钮后隐藏横幅的秒数
+    CDN_FIX: Cloudflare/CDN 兼容修复
+    CDN_FIX_HELP: 使用客户端 JavaScript 显示或隐藏横幅，避免 CDN 缓存导致的问题
+    SHOW_ON_PAGES: 仅在以下页面显示
+    SHOW_ON_PAGES_HELP: 仅在所选页面显示横幅。留空则在除排除页面外的所有页面显示。
+    HIDE_ON_PAGES: 排除的页面
+    HIDE_ON_PAGES_HELP: 在所选页面隐藏横幅（即使这些页面也在显示列表中）
+    APPEARANCE: 外观
+    BEHAVIOUR: 行为
+    POSITION: 横幅位置
+    POSITION_BOTTOM: 底部
+    POSITION_TOP: 顶部
+    POSITION_HELP: 选择横幅的显示位置
